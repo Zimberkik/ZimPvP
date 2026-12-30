@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" width="160" alt="ZimPvP">
+</p>
+
 # ZimPvP
 
 Ресурспак для PvP в Minecraft 1.21.11 — сборка **Snowstorm + Vanilla+ + PvP** в одном паке.
